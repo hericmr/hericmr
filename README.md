@@ -1,68 +1,54 @@
 # Héric Moura
 
-🌐 [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md)
+[English](README.en.md) · [Español](README.es.md) · **Português**
 
-**Desenvolvedor Python & Web** - Santos, Brasil
+**Assistente social e desenvolvedor Python & Web** · Santos, SP
 
-Construo aplicações web, scrapers, ferramentas de visão computacional e jogos educativos, de ponta a ponta: coleta de dados, backend, frontend e publicação. Minha formação em Serviço Social (UNIFESP) orienta o que eu construo - tecnologia voltada pra justiça social, acesso público à informação e revolução ecológica.
+Sou assistente social formado pela Universidade Federal de São Paulo (UNIFESP, 2026), e essa formação orienta o que eu construo: tecnologia voltada para a justiça social, o acesso público à informação e a revolução ecológica.
 
-**Aberto a oportunidades** como desenvolvedor (estágio, júnior ou freelance). Contato: [heric.m.r@gmail.com](mailto:heric.m.r@gmail.com).
+**Aberto a oportunidades** como desenvolvedor (estágio, júnior ou freelance).
 
-## Projetos em Destaque
+[Portfólio](https://hericmr.github.io/me/portuguese.html) · [heric.m.r@gmail.com](mailto:heric.m.r@gmail.com)
 
-### [OPIN](https://github.com/hericmr/opin)
-Observatório dos Professores Indígenas no Estado de São Paulo, mapeia as escolas indígenas do estado.
-`JavaScript` `Mapbox GL` `Docker`
+## Projeto em destaque
 
-### [Paciência](https://github.com/hericmr/paciencia)
-Jogo de cartas educativo no estilo "Connections/Solitaire de Associações" sobre o Serviço Social Brasileiro: conceitos, autoras/es, marcos históricos e o Código de Ética de 1993. Direto no navegador, sem instalação.
-`JavaScript` `HTML` `CSS`
+### [OPIN · Observatório dos Professores Indígenas do Estado de São Paulo](https://opin.unifesp.br/)
+Plataforma pública do LINDI/UNIFESP que mapeia as escolas indígenas do estado de São Paulo: mapa interativo, uma página para cada escola, painel de dados, materiais didáticos, jogos, histórias tradicionais e a coleção de vídeos Lindiflix. Desenvolvi todo o sistema, da interface ao banco de dados e à implantação nos servidores da universidade.
 
-### [Concurseira Pobre](https://hericmr.github.io/ConcurseiraPobre)
-Plataforma gratuita de preparação para concursos, com banco de questões da banca AVANÇA-SP. Backend em Python automatiza a coleta de provas e gabaritos via web scraping.
-`Python` `Web Scraping` `JavaScript`
+`React` `Vite` `OpenLayers` `PostgreSQL` `PostgREST` `Docker` `Nginx`
 
-### [El Vigilante](https://github.com/hericmr/El-Vigilante)
-Visualização em tempo real das câmeras públicas de Santos, consumindo endpoints HTTPS abertos, com análise de vídeo em OpenCV. [Versão web disponível](https://hericmr.github.io/cameras).
-`Python` `OpenCV` `APIs`
+[Site](https://opin.unifesp.br/) · [Código](https://github.com/hericmr/opin)
 
-### [Geosantos (O Caiçara)](https://github.com/hericmr/geosantos)
-Jogo educativo de geolocalização em que o jogador identifica os bairros de Santos no mapa, resgatando referências culturais da região.
-`TypeScript` `React`
+## Outros projetos
 
-### [Cartografia Social de Santos](https://hericmr.github.io/cartografiasocial)
-Mapa dinâmico das territorialidades e lutas dos movimentos sociais de Santos/SP, desenvolvido em parceria com Leandro Fadelli. Conteúdo produzido por estudantes de Serviço Social da UNIFESP na disciplina Política Social 2 (2024 a 2025).
-`React` `Mapbox GL` `Dados Georreferenciados`
-
-### [Lindiflix](https://hericmr.github.io/Lindiflix)
-Portal com produções audiovisuais de estudantes da Licenciatura Intercultural Indígena da UNIFESP (2024), celebrando a diversidade dos povos indígenas de São Paulo. Divulgado em canais da universidade: [Instagram](https://www.instagram.com/p/DIoXejlo6I6/), [Portal ProEC](https://proreitoria.unifesp.br/proec/noticias/dia-dos-povos-indigenas-criancas-registram-seu-cotidiano-no-lindiflix) e [Facebook](https://www.facebook.com/Unifespoficial/posts/-no-dia-dos-povos-ind%C3%ADgenas-mergulhe-na-riqueza-cultural-e-no-cotidiano-das-alde/992617003047966/).
-`HTML` `CSS` `JavaScript`
-
-## Stack & Ferramentas
-
-- **Linguagem principal:** Python
-- **Desenvolvimento web:** Django, TypeScript, JavaScript, React, Tailwind CSS, HTML, CSS
-- **Mapas:** Leaflet, Mapbox GL, MapLibre
-- **Bibliotecas:** OpenCV, Pygame
-- **Ferramentas:** Git/GitHub, Linux
-
-## Certificações
-
-- [CS50's Introduction to Cybersecurity](https://cs50.harvard.edu/certificates/a8bad3df-610c-4d32-9d61-a5ebff587112), Harvard University (2025)
-- [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/certificates/9537dc35-e94f-4415-b755-8ccbf17f4540), Harvard University (2023)
-- Python para Ciência de Dados, Universidade de São Paulo (USP), 40h (2024)
+| Projeto | Sobre | Stack |
+|---|---|---|
+| [Paciência](https://hericmr.github.io/paciencia/) | Jogo de cartas educativo, no estilo paciência de associações, sobre o Serviço Social brasileiro: conceitos, autoras e autores, marcos históricos e o Código de Ética de 1993. | `JavaScript` |
+| [Geosantos](https://hericmr.github.io/geosantos/) | Jogo de geolocalização em que o jogador encontra no mapa os bairros e lugares de Santos, resgatando referências culturais da região. | `TypeScript` `React` |
+| [Cartografia Social de Santos](https://hericmr.github.io/cartografiasocial) | Mapa das territorialidades e lutas dos movimentos sociais de Santos, feito com Leandro Fadelli e com conteúdo de estudantes de Serviço Social da UNIFESP (Política Social 2, 2024 a 2025). | `React` `Mapbox GL` |
+| [Lindiflix](https://hericmr.github.io/Lindiflix) | Vídeos de estudantes da Licenciatura Intercultural Indígena da UNIFESP (2024). Divulgado pela universidade no [Instagram](https://www.instagram.com/p/DIoXejlo6I6/), no [Portal ProEC](https://proreitoria.unifesp.br/proec/noticias/dia-dos-povos-indigenas-criancas-registram-seu-cotidiano-no-lindiflix) e no [Facebook](https://www.facebook.com/Unifespoficial/posts/-no-dia-dos-povos-ind%C3%ADgenas-mergulhe-na-riqueza-cultural-e-no-cotidiano-das-alde/992617003047966/). | `HTML` `CSS` `JavaScript` |
+| [Concurseira Pobre](https://hericmr.github.io/ConcurseiraPobre) | Preparação gratuita para concursos com questões da banca AVANÇA-SP, coletadas por web scraping em Python. | `Python` `JavaScript` |
+| [El Vigilante](https://github.com/hericmr/El-Vigilante) | Câmeras públicas de Santos em tempo real, a partir de endpoints HTTPS abertos, com análise de vídeo em OpenCV. [Versão web](https://hericmr.github.io/cameras). | `Python` `OpenCV` |
 
 ## Publicações
 
-- [Mudanças Climáticas: Deslizamentos na Baixada Santista e a Responsabilidade Socioambiental do Estado](https://doi.org/10.58422/releo2024.e1603), com Leonardo Bernardes Guimarães e Edson Ricardo Saleme. Leopoldianum, 2024.
-- [Alienação e Automação: O Impacto das IAs e do GPT no Mundo do Trabalho](https://contrapoder.net/artigo/alienacao-e-automatizacao-o-impacto-das-ias-e-do-gpt-no-mundo-do-trabalho/), Contrapoder, 2024.
+- [Oxxoxxização de Santos](https://www.jornalsantista.com.br/noticia/oxxoxxizacao-de-santos), artigo de opinião. Jornal Santista, 2026.
 - [Estado e Filantropia em Santos](https://repositorio.unifesp.br/items/a5247f6c-32d6-4cf2-929a-b4aec4f0a17d), TCC em Serviço Social, orientação de Sônia Regina Nozabielli. UNIFESP, 2026.
+- [Mudanças Climáticas: Deslizamentos na Baixada Santista e a Responsabilidade Socioambiental do Estado](https://doi.org/10.58422/releo2024.e1603), com Leonardo Bernardes Guimarães e Edson Ricardo Saleme. Leopoldianum, 2024.
+- [Alienação e Automação: O Impacto das IAs e do GPT no Mundo do Trabalho](https://contrapoder.net/artigo/alienacao-e-automatizacao-o-impacto-das-ias-e-do-gpt-no-mundo-do-trabalho/). Contrapoder, 2024.
 
-## Formação
+## Stack
 
-- **Bacharelado em Serviço Social**, Universidade Federal de São Paulo (UNIFESP), conclusão prevista para julho de 2026
+- **Linguagem principal:** Python
+- **Web:** Django, TypeScript, JavaScript, React, Vite, Tailwind CSS, HTML, CSS
+- **Mapas:** OpenLayers, Leaflet, Mapbox GL, MapLibre
+- **Dados e infraestrutura:** PostgreSQL, PostgREST, Docker, Nginx
+- **Bibliotecas:** OpenCV, Pygame
+- **Ferramentas:** Git, GitHub, Linux
 
-## Contato
+## Formação e certificações
 
-- 📧 E-mail: [heric.m.r@gmail.com](mailto:heric.m.r@gmail.com)
-- 🗃️ GitHub: [hericmr](https://github.com/hericmr)
+- **Bacharelado em Serviço Social**, Universidade Federal de São Paulo (UNIFESP), Campus Baixada Santista. Concluído em 2026.
+- [CS50's Introduction to Cybersecurity](https://cs50.harvard.edu/certificates/a8bad3df-610c-4d32-9d61-a5ebff587112), Harvard University, 2025.
+- [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/certificates/9537dc35-e94f-4415-b755-8ccbf17f4540), Harvard University, 2023.
+- Python para Ciência de Dados, Universidade de São Paulo (USP), 40h, 2024.
