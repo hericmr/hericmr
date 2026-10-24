@@ -34,6 +34,7 @@ Plataforma pública del LINDI/UNIFESP que mapea las escuelas indígenas del esta
 
 - [Oxxoxxização de Santos](https://www.jornalsantista.com.br/noticia/oxxoxxizacao-de-santos), artículo de opinión. Jornal Santista, 2026 (en portugués).
 - [Estado e Filantropia em Santos](https://repositorio.unifesp.br/items/a5247f6c-32d6-4cf2-929a-b4aec4f0a17d), trabajo de fin de grado en Trabajo Social, dirigido por Sônia Regina Nozabielli. UNIFESP, 2026 (en portugués).
+- [Mapas para que(m)?](https://aterraeredonda.com.br/mapas-para-quem/) ("¿Mapas para qué (y para quién)?"), ensayo. A Terra é Redonda, 2025 (en portugués).
 - [Mudanças Climáticas: Deslizamentos na Baixada Santista e a Responsabilidade Socioambiental do Estado](https://doi.org/10.58422/releo2024.e1603), con Leonardo Bernardes Guimarães y Edson Ricardo Saleme. Leopoldianum, 2024 (en portugués).
 - [Alienação e Automação: O Impacto das IAs e do GPT no Mundo do Trabalho](https://contrapoder.net/artigo/alienacao-e-automatizacao-o-impacto-das-ias-e-do-gpt-no-mundo-do-trabalho/). Contrapoder, 2024 (en portugués).
 

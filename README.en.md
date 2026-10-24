@@ -34,6 +34,7 @@ A public platform by LINDI/UNIFESP that maps the indigenous schools of São Paul
 
 - [Oxxoxxização de Santos](https://www.jornalsantista.com.br/noticia/oxxoxxizacao-de-santos) ("The Oxxo-ization of Santos"), opinion piece. Jornal Santista, 2026 (in Portuguese).
 - [Estado e Filantropia em Santos](https://repositorio.unifesp.br/items/a5247f6c-32d6-4cf2-929a-b4aec4f0a17d) ("State and philanthropy in Santos"), undergraduate thesis in Social Work, advised by Sônia Regina Nozabielli. UNIFESP, 2026 (in Portuguese).
+- [Mapas para que(m)?](https://aterraeredonda.com.br/mapas-para-quem/) ("Maps for what (and for whom)?"), essay. A Terra é Redonda, 2025 (in Portuguese).
 - [Mudanças Climáticas: Deslizamentos na Baixada Santista e a Responsabilidade Socioambiental do Estado](https://doi.org/10.58422/releo2024.e1603) ("Climate change: landslides in Baixada Santista and the socio-environmental responsibility of the State"), with Leonardo Bernardes Guimarães and Edson Ricardo Saleme. Leopoldianum, 2024 (in Portuguese).
 - [Alienação e Automação: O Impacto das IAs e do GPT no Mundo do Trabalho](https://contrapoder.net/artigo/alienacao-e-automatizacao-o-impacto-das-ias-e-do-gpt-no-mundo-do-trabalho/) ("Alienation and automation: the impact of AI and GPT on the world of work"). Contrapoder, 2024 (in Portuguese).
 
