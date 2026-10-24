@@ -13,7 +13,7 @@ Sou assistente social formado pela Universidade Federal de São Paulo (UNIFESP, 
 ## Projeto em destaque
 
 ### [OPIN · Observatório dos Professores Indígenas do Estado de São Paulo](https://opin.unifesp.br/)
-Plataforma pública do LINDI/UNIFESP que mapeia as escolas indígenas do estado de São Paulo: mapa interativo, uma página para cada escola, painel de dados, materiais didáticos, jogos, histórias tradicionais e a coleção de vídeos Lindiflix. Desenvolvi todo o sistema, da interface ao banco de dados e à implantação nos servidores da universidade.
+Plataforma pública do LINDI/UNIFESP que mapeia as escolas indígenas do estado de São Paulo: mapa interativo, uma página para cada escola, painel de dados, materiais didáticos, jogos, histórias e a coleção de vídeos Lindiflix. Desenvolvi todo o sistema, da interface ao banco de dados.
 
 `React` `Vite` `OpenLayers` `PostgreSQL` `PostgREST` `Docker` `Nginx`
 

@@ -13,7 +13,7 @@ I'm a social worker graduated from the Federal University of São Paulo (UNIFESP
 ## Featured project
 
 ### [OPIN · Observatory of Indigenous Teachers of São Paulo State](https://opin.unifesp.br/)
-A public platform by LINDI/UNIFESP that maps the indigenous schools of São Paulo State: interactive map, a page for each school, data dashboard, teaching materials, games, traditional stories and the Lindiflix video collection. I developed the whole system, from the interface to the database and the deploy on the university's servers.
+A public platform by LINDI/UNIFESP that maps the indigenous schools of São Paulo State: interactive map, a page for each school, data dashboard, teaching materials, games, stories and the Lindiflix video collection. I developed the whole system, from the interface to the database.
 
 `React` `Vite` `OpenLayers` `PostgreSQL` `PostgREST` `Docker` `Nginx`
 

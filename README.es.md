@@ -13,7 +13,7 @@ Soy trabajador social, graduado en la Universidad Federal de São Paulo (UNIFESP
 ## Proyecto destacado
 
 ### [OPIN · Observatorio de los Profesores Indígenas del Estado de São Paulo](https://opin.unifesp.br/)
-Plataforma pública del LINDI/UNIFESP que mapea las escuelas indígenas del estado de São Paulo: mapa interactivo, una página por escuela, panel de datos, materiales didácticos, juegos, historias tradicionales y la colección de vídeos Lindiflix. Desarrollé todo el sistema, desde la interfaz hasta la base de datos y el despliegue en los servidores de la universidad.
+Plataforma pública del LINDI/UNIFESP que mapea las escuelas indígenas del estado de São Paulo: mapa interactivo, una página por escuela, panel de datos, materiales didácticos, juegos, historias y la colección de vídeos Lindiflix. Desarrollé todo el sistema, desde la interfaz hasta la base de datos.
 
 `React` `Vite` `OpenLayers` `PostgreSQL` `PostgREST` `Docker` `Nginx`
 
