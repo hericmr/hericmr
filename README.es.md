@@ -4,7 +4,7 @@
 
 **Trabajador social y desarrollador Python & Web** · Santos, Brasil
 
-Soy trabajador social, graduado en la Universidad Federal de São Paulo (UNIFESP, 2026), y esa formación orienta lo que construyo: tecnología al servicio de la justicia social, el acceso público a la información y la transición ecológica.
+Soy trabajador social, graduado en la Universidad Federal de São Paulo (UNIFESP, 2026), y esa formación orienta lo que construyo: tecnología al servicio de la justicia social, el acceso público a la información y la revolución ecológica.
 
 **Abierto a oportunidades** como desarrollador (prácticas, junior o freelance).
 
