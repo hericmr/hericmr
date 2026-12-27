@@ -1,51 +1,43 @@
 # Héric Moura
 
-**English** · [Español](README.es.md) · [Português](README.pt.md)
+English · [Español](README.es.md) · [Português](README.md)
 
-**Social worker and Python & Web developer** · Santos, Brazil
+**Social worker and software developer · Santos, Brazil**
 
-I'm a social worker graduated from the Federal University of São Paulo (UNIFESP, 2026), and that background shapes what I build: technology for social justice, public access to information and ecological transition.
+Bachelor’s degree in Social Work from UNIFESP (2026). I build web applications, data analysis tools and maps focused on education, public policy and access to information.
 
-**Open to opportunities** as a developer (internship, junior or freelance).
+Open to software development and data analysis opportunities.
 
-[Portfolio](https://hericmr.github.io/me/) · [heric.m.r@gmail.com](mailto:heric.m.r@gmail.com)
+[Portfolio](https://hericmr.github.io/me/) · [LinkedIn](https://www.linkedin.com/in/h%C3%A9ric-moura-13ab002b3/) · [Contact](mailto:heric.m.r@gmail.com)
 
-## Featured project
+## Selected projects
 
-### [OPIN · Observatory of Indigenous Teachers of São Paulo State](https://opin.unifesp.br/)
-A public platform by LINDI/UNIFESP that maps the indigenous schools of São Paulo State: interactive map, a page for each school, data dashboard, teaching materials, games, stories and the Lindiflix video collection. I developed the whole system, from the interface to the database.
+| Project | Description |
+| --- | --- |
+| [OPIN](https://github.com/hericmr/opin) | Observatory of Indigenous schools in São Paulo (LINDI/UNIFESP). |
+| [Cartografia Social de Santos](https://github.com/hericmr/cartografiasocial) | Map of territories and social movements, in collaboration with Leandro Fadelli and UNIFESP students. |
+| [OSCs Santos](https://github.com/hericmr/oscs_santos) | Mapping and analysis of civil society organizations and public funding. |
+| [GeoSantos](https://github.com/hericmr/geosantos) | Educational geolocation game about Santos and its memory. |
+| [Paciência](https://github.com/hericmr/paciencia) | Educational game about Social Work, with web and Linux versions. |
+| [Escolas indígenas de SP](https://github.com/hericmr/analise_escolas_indigenas_SP_2025) | Educational data processing and visualization. |
 
-`React` `Vite` `OpenLayers` `PostgreSQL` `PostgREST` `Docker` `Nginx`
+[OPIN](https://opin.unifesp.br/) · [GeoSantos](https://hericmr.github.io/geosantos/) · [Paciência](https://hericmr.github.io/paciencia/) · [Other projects](https://github.com/hericmr?tab=repositories)
 
-[Website](https://opin.unifesp.br/) · [Code](https://github.com/hericmr/opin)
+OPIN’s content is authored by Indigenous teachers affiliated with LINDI.
 
-## Other projects
+## Technologies
 
-| Project | About | Stack |
-|---|---|---|
-| [Paciência](https://hericmr.github.io/paciencia/) | An educational card game, in the style of association solitaire, about Brazilian Social Work: concepts, authors, historical milestones and the 1993 Code of Ethics. | `JavaScript` |
-| [Geosantos](https://hericmr.github.io/geosantos/) | A geolocation game where players find the neighborhoods and landmarks of Santos on the map, bringing back cultural references of the region. | `TypeScript` `React` |
-| [Social Cartography of Santos](https://hericmr.github.io/cartografiasocial) | A map of the territories and struggles of social movements in Santos, made with Leandro Fadelli, with content by UNIFESP Social Work students (Política Social 2, 2024 to 2025). | `React` `Mapbox GL` |
-| [Lindiflix](https://hericmr.github.io/Lindiflix) | Videos by students of UNIFESP's Licenciatura Intercultural Indígena (2024). Featured by the university on [Instagram](https://www.instagram.com/p/DIoXejlo6I6/), the [ProEC portal](https://proreitoria.unifesp.br/proec/noticias/dia-dos-povos-indigenas-criancas-registram-seu-cotidiano-no-lindiflix) and [Facebook](https://www.facebook.com/Unifespoficial/posts/-no-dia-dos-povos-ind%C3%ADgenas-mergulhe-na-riqueza-cultural-e-no-cotidiano-das-alde/992617003047966/). | `HTML` `CSS` `JavaScript` |
-| [Concurseira Pobre](https://hericmr.github.io/ConcurseiraPobre) | Free exam preparation with past questions from the AVANÇA-SP exam board, collected with Python web scraping. | `Python` `JavaScript` |
-| [El Vigilante](https://github.com/hericmr/El-Vigilante) | Real-time public cameras of Santos from open HTTPS endpoints, with video analysis in OpenCV. [Web version](https://hericmr.github.io/cameras). | `Python` `OpenCV` |
+Python · JavaScript · TypeScript · React · PostgreSQL · OpenLayers · Leaflet · Docker · Linux
 
 ## Publications
+
+- [OPIN technical note](https://doi.org/10.5281/zenodo.25247345), 2026.
 
 - [Oxxoxxização de Santos](https://www.jornalsantista.com.br/noticia/oxxoxxizacao-de-santos) ("The Oxxo-ization of Santos"), opinion piece. Jornal Santista, 2026 (in Portuguese).
 - [Estado e Filantropia em Santos](https://repositorio.unifesp.br/items/a5247f6c-32d6-4cf2-929a-b4aec4f0a17d) ("State and philanthropy in Santos"), undergraduate thesis in Social Work, advised by Sônia Regina Nozabielli. UNIFESP, 2026 (in Portuguese).
 - [Mapas para que(m)?](https://aterraeredonda.com.br/mapas-para-quem/) ("Maps for what (and for whom)?"), essay. A Terra é Redonda, 2025 (in Portuguese).
 - [Mudanças Climáticas: Deslizamentos na Baixada Santista e a Responsabilidade Socioambiental do Estado](https://doi.org/10.58422/releo2024.e1603) ("Climate change: landslides in Baixada Santista and the socio-environmental responsibility of the State"), with Leonardo Bernardes Guimarães and Edson Ricardo Saleme. Leopoldianum, 2024 (in Portuguese).
 - [Alienação e Automação: O Impacto das IAs e do GPT no Mundo do Trabalho](https://contrapoder.net/artigo/alienacao-e-automatizacao-o-impacto-das-ias-e-do-gpt-no-mundo-do-trabalho/) ("Alienation and automation: the impact of AI and GPT on the world of work"). Contrapoder, 2024 (in Portuguese).
-
-## Stack
-
-- **Main language:** Python
-- **Web:** Django, TypeScript, JavaScript, React, Vite, Tailwind CSS, HTML, CSS
-- **Maps:** OpenLayers, Leaflet, Mapbox GL, MapLibre
-- **Data & infrastructure:** PostgreSQL, PostgREST, Docker, Nginx
-- **Libraries:** OpenCV, Pygame
-- **Tools:** Git, GitHub, Linux
 
 ## Education & certifications
 
