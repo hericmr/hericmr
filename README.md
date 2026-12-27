@@ -4,7 +4,7 @@
 
 **Assistente social e desenvolvedor de software · Santos, SP**
 
-Bacharel em Serviço Social pela UNIFESP (2026). Desenvolvo aplicações web, ferramentas de análise de dados e cartografia voltadas à educação, políticas públicas e acesso à informação.
+Bacharel em Serviço Social pela UNIFESP (2026). Desenvolvo aplicações web, ferramentas de análise de dados e cartografia. Interesso-me por tecnologia voltada para a justiça social, o acesso público à informação e a revolução ecológica.
 
 Aberto a oportunidades de desenvolvimento de software e análise de dados.
 
@@ -19,7 +19,6 @@ Aberto a oportunidades de desenvolvimento de software e análise de dados.
 | [OSCs Santos](https://github.com/hericmr/oscs_santos) | Análise e mapeamento de organizações sociais e recursos públicos. |
 | [GeoSantos](https://github.com/hericmr/geosantos) | Jogo educativo de geolocalização e memória de Santos. |
 | [Paciência](https://github.com/hericmr/paciencia) | Jogo educativo sobre Serviço Social, com versões web e Linux. |
-| [Escolas indígenas de SP](https://github.com/hericmr/analise_escolas_indigenas_SP_2025) | Processamento e visualização de dados educacionais. |
 
 [OPIN](https://opin.unifesp.br/) · [GeoSantos](https://hericmr.github.io/geosantos/) · [Paciência](https://hericmr.github.io/paciencia/) · [Outros projetos](https://github.com/hericmr?tab=repositories)
 
