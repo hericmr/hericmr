@@ -4,7 +4,7 @@ English · [Español](README.es.md) · [Português](README.md)
 
 **Social worker and software developer · Santos, Brazil**
 
-Bachelor’s degree in Social Work from UNIFESP (2026). I build web applications, data analysis tools and maps focused on education, public policy and access to information.
+Bachelor’s degree in Social Work from UNIFESP (2026). I build web applications, data analysis tools and maps. I am interested in technology for social justice, public access to information and ecological revolution.
 
 Open to software development and data analysis opportunities.
 
@@ -19,7 +19,6 @@ Open to software development and data analysis opportunities.
 | [OSCs Santos](https://github.com/hericmr/oscs_santos) | Mapping and analysis of civil society organizations and public funding. |
 | [GeoSantos](https://github.com/hericmr/geosantos) | Educational geolocation game about Santos and its memory. |
 | [Paciência](https://github.com/hericmr/paciencia) | Educational game about Social Work, with web and Linux versions. |
-| [Escolas indígenas de SP](https://github.com/hericmr/analise_escolas_indigenas_SP_2025) | Educational data processing and visualization. |
 
 [OPIN](https://opin.unifesp.br/) · [GeoSantos](https://hericmr.github.io/geosantos/) · [Paciência](https://hericmr.github.io/paciencia/) · [Other projects](https://github.com/hericmr?tab=repositories)
 
